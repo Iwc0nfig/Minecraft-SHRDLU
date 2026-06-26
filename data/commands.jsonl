@@ -1,0 +1,478 @@
+{"text": "make a planks", "tokens": ["make", "a", "planks"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "pick up a coal", "tokens": ["pick", "up", "a", "coal"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "set down bed", "tokens": ["set", "down", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "leave an plank", "tokens": ["leave", "an", "plank"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "set down the bed", "tokens": ["set", "down", "the", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "construct planks", "tokens": ["construct", "planks"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "eat a food", "tokens": ["eat", "a", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "grab the surface coal", "tokens": ["grab", "the", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "eat an mutton", "tokens": ["eat", "an", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "eat an food", "tokens": ["eat", "an", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "drop 5 planks", "tokens": ["drop", "5", "planks"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "craft the bread", "tokens": ["craft", "the", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "devour the wheat", "tokens": ["devour", "the", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "pick a wheat", "tokens": ["pick", "a", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "chop down an pine tree", "tokens": ["chop", "down", "an", "pine", "tree"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "leave 3 stick", "tokens": ["leave", "3", "stick"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "discard 3 wool", "tokens": ["discard", "3", "wool"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "cut a tree", "tokens": ["cut", "a", "tree"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "fell oak", "tokens": ["fell", "oak"], "labels": ["O", "B-ITEM"], "intent": "chop"}
+{"text": "take coal", "tokens": ["take", "coal"], "labels": ["O", "B-ITEM"], "intent": "collect"}
+{"text": "extract an stone deposit", "tokens": ["extract", "an", "stone", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "gather a wheat plant", "tokens": ["gather", "a", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "extract stones", "tokens": ["extract", "stones"], "labels": ["O", "B-ITEM"], "intent": "mine"}
+{"text": "take an surface coal", "tokens": ["take", "an", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "pick wheat plant", "tokens": ["pick", "wheat", "plant"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "pick up surface coal", "tokens": ["pick", "up", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "throw away 2 stone", "tokens": ["throw", "away", "2", "stone"], "labels": ["O", "O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "drop the coal", "tokens": ["drop", "the", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "run to cave", "tokens": ["run", "to", "cave"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "create the stone axe", "tokens": ["create", "the", "stone", "axe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "toss wool", "tokens": ["toss", "wool"], "labels": ["O", "B-ITEM"], "intent": "drop"}
+{"text": "what am i carrying", "tokens": ["what", "am", "i", "carrying"], "labels": ["O", "O", "O", "O"], "intent": "inspect"}
+{"text": "craft a wooden sword", "tokens": ["craft", "a", "wooden", "sword"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "chop an oak", "tokens": ["chop", "an", "oak"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "cut an tree", "tokens": ["cut", "an", "tree"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "drop the bread", "tokens": ["drop", "the", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "head to a fields", "tokens": ["head", "to", "a", "fields"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "throw away 2 wheat", "tokens": ["throw", "away", "2", "wheat"], "labels": ["O", "O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "dig the stones", "tokens": ["dig", "the", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "chop tree", "tokens": ["chop", "tree"], "labels": ["O", "B-ITEM"], "intent": "chop"}
+{"text": "mine the coal", "tokens": ["mine", "the", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "move to an plains", "tokens": ["move", "to", "an", "plains"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "move to a woods", "tokens": ["move", "to", "a", "woods"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "mine an stones", "tokens": ["mine", "an", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "eat an wheat", "tokens": ["eat", "an", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "collect a coal", "tokens": ["collect", "a", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "devour a wheat", "tokens": ["devour", "a", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "eat a meat", "tokens": ["eat", "a", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "craft an bed", "tokens": ["craft", "an", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "dig the stone", "tokens": ["dig", "the", "stone"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "grab the coal", "tokens": ["grab", "the", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "status", "tokens": ["status"], "labels": ["O"], "intent": "inspect"}
+{"text": "grab a surface coal", "tokens": ["grab", "a", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "attack it", "tokens": ["attack", "it"], "labels": ["O", "O"], "intent": "fight"}
+{"text": "chop oak", "tokens": ["chop", "oak"], "labels": ["O", "B-ITEM"], "intent": "chop"}
+{"text": "gather the wheat", "tokens": ["gather", "the", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "extract an stone", "tokens": ["extract", "an", "stone"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "cut an pine tree", "tokens": ["cut", "an", "pine", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "forge planks", "tokens": ["forge", "planks"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "attack", "tokens": ["attack"], "labels": ["O"], "intent": "fight"}
+{"text": "head to plains", "tokens": ["head", "to", "plains"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "head to the base", "tokens": ["head", "to", "the", "base"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "travel to plains", "tokens": ["travel", "to", "plains"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "pick the wheat", "tokens": ["pick", "the", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "walk to an cave", "tokens": ["walk", "to", "an", "cave"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "run to a cave", "tokens": ["run", "to", "a", "cave"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "extract stone deposit", "tokens": ["extract", "stone", "deposit"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "leave 2 coal", "tokens": ["leave", "2", "coal"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "excavate the stone deposit", "tokens": ["excavate", "the", "stone", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "drop 2 wool", "tokens": ["drop", "2", "wool"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "dig stones", "tokens": ["dig", "stones"], "labels": ["O", "B-ITEM"], "intent": "mine"}
+{"text": "go to a mines", "tokens": ["go", "to", "a", "mines"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "move to a cave", "tokens": ["move", "to", "a", "cave"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "build wooden axe", "tokens": ["build", "wooden", "axe"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "collect the coal", "tokens": ["collect", "the", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "pick up coal", "tokens": ["pick", "up", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "forge an stone axe", "tokens": ["forge", "an", "stone", "axe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "deploy the bed", "tokens": ["deploy", "the", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "pick up a surface coal", "tokens": ["pick", "up", "a", "surface", "coal"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "cut down an oak", "tokens": ["cut", "down", "an", "oak"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "eat meat", "tokens": ["eat", "meat"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "fell a oak", "tokens": ["fell", "a", "oak"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "collect a wheat", "tokens": ["collect", "a", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "consume the mutton", "tokens": ["consume", "the", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "eat a wheat", "tokens": ["eat", "a", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "grab an coal", "tokens": ["grab", "an", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "create wood sword", "tokens": ["create", "wood", "sword"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "harvest a wheat", "tokens": ["harvest", "a", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "collect the wheat plant", "tokens": ["collect", "the", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "consume an wheat", "tokens": ["consume", "an", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "what do i have", "tokens": ["what", "do", "i", "have"], "labels": ["O", "O", "O", "O"], "intent": "inspect"}
+{"text": "run to an fields", "tokens": ["run", "to", "an", "fields"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "grab surface coal", "tokens": ["grab", "surface", "coal"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "run to the forest", "tokens": ["run", "to", "the", "forest"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "kill the enemy", "tokens": ["kill", "the", "enemy"], "labels": ["O", "O", "O"], "intent": "fight"}
+{"text": "consume a food", "tokens": ["consume", "a", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "excavate the stones", "tokens": ["excavate", "the", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "cut down a tree", "tokens": ["cut", "down", "a", "tree"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "build a sword", "tokens": ["build", "a", "sword"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "excavate coal deposit", "tokens": ["excavate", "coal", "deposit"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "put down an bed", "tokens": ["put", "down", "an", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "throw away 3 stone", "tokens": ["throw", "away", "3", "stone"], "labels": ["O", "O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "toss plank", "tokens": ["toss", "plank"], "labels": ["O", "B-ITEM"], "intent": "drop"}
+{"text": "head to fields", "tokens": ["head", "to", "fields"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "fight the enemy", "tokens": ["fight", "the", "enemy"], "labels": ["O", "O", "O"], "intent": "fight"}
+{"text": "fell an tree", "tokens": ["fell", "an", "tree"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "create axe", "tokens": ["create", "axe"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "toss 3 log", "tokens": ["toss", "3", "log"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "take a nap", "tokens": ["take", "a", "nap"], "labels": ["O", "O", "O"], "intent": "sleep"}
+{"text": "travel to a camp", "tokens": ["travel", "to", "a", "camp"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "harvest wheat", "tokens": ["harvest", "wheat"], "labels": ["O", "B-ITEM"], "intent": "harvest"}
+{"text": "cut down the tree", "tokens": ["cut", "down", "the", "tree"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "fell tree", "tokens": ["fell", "tree"], "labels": ["O", "B-ITEM"], "intent": "chop"}
+{"text": "travel to woods", "tokens": ["travel", "to", "woods"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "head to the cave", "tokens": ["head", "to", "the", "cave"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "chop the pine", "tokens": ["chop", "the", "pine"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "strike it", "tokens": ["strike", "it"], "labels": ["O", "O"], "intent": "fight"}
+{"text": "mine the stones", "tokens": ["mine", "the", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "leave 2 stick", "tokens": ["leave", "2", "stick"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "run to woods", "tokens": ["run", "to", "woods"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "gather a wheat", "tokens": ["gather", "a", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "head to an forest", "tokens": ["head", "to", "an", "forest"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "mine coal deposit", "tokens": ["mine", "coal", "deposit"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "extract an coal", "tokens": ["extract", "an", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "forge a planks", "tokens": ["forge", "a", "planks"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "build the bed", "tokens": ["build", "the", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "take surface coal", "tokens": ["take", "surface", "coal"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "chop pine tree", "tokens": ["chop", "pine", "tree"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "go to sleep", "tokens": ["go", "to", "sleep"], "labels": ["O", "O", "O"], "intent": "sleep"}
+{"text": "cut pine tree", "tokens": ["cut", "pine", "tree"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "fell the oak tree", "tokens": ["fell", "the", "oak", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "fight it", "tokens": ["fight", "it"], "labels": ["O", "O"], "intent": "fight"}
+{"text": "hit the enemy", "tokens": ["hit", "the", "enemy"], "labels": ["O", "O", "O"], "intent": "fight"}
+{"text": "move to a mines", "tokens": ["move", "to", "a", "mines"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "strike the enemy", "tokens": ["strike", "the", "enemy"], "labels": ["O", "O", "O"], "intent": "fight"}
+{"text": "cut down an tree", "tokens": ["cut", "down", "an", "tree"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "excavate stone deposit", "tokens": ["excavate", "stone", "deposit"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "battle", "tokens": ["battle"], "labels": ["O"], "intent": "fight"}
+{"text": "deploy a bed", "tokens": ["deploy", "a", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "move to field", "tokens": ["move", "to", "field"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "consume a bread", "tokens": ["consume", "a", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "leave an coal", "tokens": ["leave", "an", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "construct a wooden axe", "tokens": ["construct", "a", "wooden", "axe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "consume wheat", "tokens": ["consume", "wheat"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "craft stone pickaxe", "tokens": ["craft", "stone", "pickaxe"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "cut down a pine", "tokens": ["cut", "down", "a", "pine"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "extract a coal", "tokens": ["extract", "a", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "grab a coal", "tokens": ["grab", "a", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "eat an bread", "tokens": ["eat", "an", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "put down bed", "tokens": ["put", "down", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "fell a pine", "tokens": ["fell", "a", "pine"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "put down a bed", "tokens": ["put", "down", "a", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "collect the wheat", "tokens": ["collect", "the", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "fell pine tree", "tokens": ["fell", "pine", "tree"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "cut down the oak", "tokens": ["cut", "down", "the", "oak"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "throw away 2 stick", "tokens": ["throw", "away", "2", "stick"], "labels": ["O", "O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "excavate coal vein", "tokens": ["excavate", "coal", "vein"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "cut down tree", "tokens": ["cut", "down", "tree"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "construct an stone sword", "tokens": ["construct", "an", "stone", "sword"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "extract coal deposit", "tokens": ["extract", "coal", "deposit"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "make stone sword", "tokens": ["make", "stone", "sword"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "leave 5 plank", "tokens": ["leave", "5", "plank"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "travel to the camp", "tokens": ["travel", "to", "the", "camp"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "check", "tokens": ["check"], "labels": ["O"], "intent": "inspect"}
+{"text": "leave stones", "tokens": ["leave", "stones"], "labels": ["O", "B-ITEM"], "intent": "drop"}
+{"text": "battle the enemy", "tokens": ["battle", "the", "enemy"], "labels": ["O", "O", "O"], "intent": "fight"}
+{"text": "take the surface coal", "tokens": ["take", "the", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "make a torches", "tokens": ["make", "a", "torches"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "eat wheat", "tokens": ["eat", "wheat"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "forge the stone axe", "tokens": ["forge", "the", "stone", "axe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "toss planks", "tokens": ["toss", "planks"], "labels": ["O", "B-ITEM"], "intent": "drop"}
+{"text": "toss 2 wheat", "tokens": ["toss", "2", "wheat"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "pick wheat", "tokens": ["pick", "wheat"], "labels": ["O", "B-ITEM"], "intent": "harvest"}
+{"text": "go to the forest", "tokens": ["go", "to", "the", "forest"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "build a bread", "tokens": ["build", "a", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "grab coal", "tokens": ["grab", "coal"], "labels": ["O", "B-ITEM"], "intent": "collect"}
+{"text": "extract coal", "tokens": ["extract", "coal"], "labels": ["O", "B-ITEM"], "intent": "mine"}
+{"text": "craft an wooden axe", "tokens": ["craft", "an", "wooden", "axe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "pick the wheat plant", "tokens": ["pick", "the", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "gather an wheat plant", "tokens": ["gather", "an", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "go to an plains", "tokens": ["go", "to", "an", "plains"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "eat bread", "tokens": ["eat", "bread"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "eat a bread", "tokens": ["eat", "a", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "excavate stones", "tokens": ["excavate", "stones"], "labels": ["O", "B-ITEM"], "intent": "mine"}
+{"text": "devour an bread", "tokens": ["devour", "an", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "fell the oak", "tokens": ["fell", "the", "oak"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "make an bed", "tokens": ["make", "an", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "go to the base", "tokens": ["go", "to", "the", "base"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "excavate a coal deposit", "tokens": ["excavate", "a", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "fell oak tree", "tokens": ["fell", "oak", "tree"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "go to home", "tokens": ["go", "to", "home"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "devour the meat", "tokens": ["devour", "the", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "throw away 2 log", "tokens": ["throw", "away", "2", "log"], "labels": ["O", "O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "make wood sword", "tokens": ["make", "wood", "sword"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "devour bread", "tokens": ["devour", "bread"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "excavate coal", "tokens": ["excavate", "coal"], "labels": ["O", "B-ITEM"], "intent": "mine"}
+{"text": "mine an coal deposit", "tokens": ["mine", "an", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "throw away 2 plank", "tokens": ["throw", "away", "2", "plank"], "labels": ["O", "O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "collect an wheat", "tokens": ["collect", "an", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "head to an plains", "tokens": ["head", "to", "an", "plains"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "cut a oak", "tokens": ["cut", "a", "oak"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "collect surface coal", "tokens": ["collect", "surface", "coal"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "collect an coal", "tokens": ["collect", "an", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "cut pine", "tokens": ["cut", "pine"], "labels": ["O", "B-ITEM"], "intent": "chop"}
+{"text": "inventory", "tokens": ["inventory"], "labels": ["O"], "intent": "inspect"}
+{"text": "cut the oak", "tokens": ["cut", "the", "oak"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "put down the bed", "tokens": ["put", "down", "the", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "go to the mines", "tokens": ["go", "to", "the", "mines"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "craft an plank", "tokens": ["craft", "an", "plank"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "kill it", "tokens": ["kill", "it"], "labels": ["O", "O"], "intent": "fight"}
+{"text": "mine coal vein", "tokens": ["mine", "coal", "vein"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "pick up the surface coal", "tokens": ["pick", "up", "the", "surface", "coal"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "devour an mutton", "tokens": ["devour", "an", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "throw away a wood logs", "tokens": ["throw", "away", "a", "wood", "logs"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "drop"}
+{"text": "move to a base", "tokens": ["move", "to", "a", "base"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "consume the food", "tokens": ["consume", "the", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "sleep", "tokens": ["sleep"], "labels": ["O"], "intent": "sleep"}
+{"text": "devour an food", "tokens": ["devour", "an", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "extract an stones", "tokens": ["extract", "an", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "cut the pine", "tokens": ["cut", "the", "pine"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "construct a bed", "tokens": ["construct", "a", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "dig an coal deposit", "tokens": ["dig", "an", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "devour a bread", "tokens": ["devour", "a", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "forge the stone sword", "tokens": ["forge", "the", "stone", "sword"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "chop a tree", "tokens": ["chop", "a", "tree"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "drop 2 log", "tokens": ["drop", "2", "log"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "build bed", "tokens": ["build", "bed"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "pick up an coal", "tokens": ["pick", "up", "an", "coal"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "place bed", "tokens": ["place", "bed"], "labels": ["O", "B-ITEM"], "intent": "place"}
+{"text": "chop oak tree", "tokens": ["chop", "oak", "tree"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "extract coal vein", "tokens": ["extract", "coal", "vein"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "eat the food", "tokens": ["eat", "the", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "walk to an woods", "tokens": ["walk", "to", "an", "woods"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "walk to an forest", "tokens": ["walk", "to", "an", "forest"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "forge a wood axe", "tokens": ["forge", "a", "wood", "axe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "move to the base", "tokens": ["move", "to", "the", "base"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "travel to the home", "tokens": ["travel", "to", "the", "home"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "make the stick", "tokens": ["make", "the", "stick"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "deploy bed", "tokens": ["deploy", "bed"], "labels": ["O", "B-ITEM"], "intent": "place"}
+{"text": "create wooden axe", "tokens": ["create", "wooden", "axe"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "chop down the oak", "tokens": ["chop", "down", "the", "oak"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "gather an wheat", "tokens": ["gather", "an", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "throw away 3 stones", "tokens": ["throw", "away", "3", "stones"], "labels": ["O", "O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "chop down the oak tree", "tokens": ["chop", "down", "the", "oak", "tree"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "consume an mutton", "tokens": ["consume", "an", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "shear the sheep", "tokens": ["shear", "the", "sheep"], "labels": ["O", "O", "B-ITEM"], "intent": "shear"}
+{"text": "craft sword", "tokens": ["craft", "sword"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "cut down a pine tree", "tokens": ["cut", "down", "a", "pine", "tree"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "craft an stone sword", "tokens": ["craft", "an", "stone", "sword"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "cut a oak tree", "tokens": ["cut", "a", "oak", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "pick an wheat plant", "tokens": ["pick", "an", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "walk to an field", "tokens": ["walk", "to", "an", "field"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "extract the coal", "tokens": ["extract", "the", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "place the bed", "tokens": ["place", "the", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "throw away an coal", "tokens": ["throw", "away", "an", "coal"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "mine the stone", "tokens": ["mine", "the", "stone"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "collect wheat plant", "tokens": ["collect", "wheat", "plant"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "go to woods", "tokens": ["go", "to", "woods"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "consume an bread", "tokens": ["consume", "an", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "excavate an coal", "tokens": ["excavate", "an", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "extract the coal deposit", "tokens": ["extract", "the", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "chop a pine", "tokens": ["chop", "a", "pine"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "set down a bed", "tokens": ["set", "down", "a", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "mine a stone deposit", "tokens": ["mine", "a", "stone", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "eat a mutton", "tokens": ["eat", "a", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "build an plank", "tokens": ["build", "an", "plank"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "chop down a pine", "tokens": ["chop", "down", "a", "pine"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "dig a stone", "tokens": ["dig", "a", "stone"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "leave 1 wheat", "tokens": ["leave", "1", "wheat"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "collect an surface coal", "tokens": ["collect", "an", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "chop down an pine", "tokens": ["chop", "down", "an", "pine"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "collect a surface coal", "tokens": ["collect", "a", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "dig a stones", "tokens": ["dig", "a", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "build the wood pickaxe", "tokens": ["build", "the", "wood", "pickaxe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "excavate an coal deposit", "tokens": ["excavate", "an", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "travel to a fields", "tokens": ["travel", "to", "a", "fields"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "make the wooden axe", "tokens": ["make", "the", "wooden", "axe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "consume an food", "tokens": ["consume", "an", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "leave 2 wool", "tokens": ["leave", "2", "wool"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "get wool from the sheep", "tokens": ["get", "wool", "from", "the", "sheep"], "labels": ["O", "O", "O", "O", "B-ITEM"], "intent": "shear"}
+{"text": "mine the coal deposit", "tokens": ["mine", "the", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "pick an wheat", "tokens": ["pick", "an", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "dig an stones", "tokens": ["dig", "an", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "craft axe", "tokens": ["craft", "axe"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "travel to a woods", "tokens": ["travel", "to", "a", "woods"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "gather wheat", "tokens": ["gather", "wheat"], "labels": ["O", "B-ITEM"], "intent": "harvest"}
+{"text": "drop 2 sticks", "tokens": ["drop", "2", "sticks"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "consume the bread", "tokens": ["consume", "the", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "consume a mutton", "tokens": ["consume", "a", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "walk to fields", "tokens": ["walk", "to", "fields"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "chop the oak", "tokens": ["chop", "the", "oak"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "set up a bed", "tokens": ["set", "up", "a", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "chop down pine", "tokens": ["chop", "down", "pine"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "go to field", "tokens": ["go", "to", "field"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "eat the meat", "tokens": ["eat", "the", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "collect an wheat plant", "tokens": ["collect", "an", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "run to a fields", "tokens": ["run", "to", "a", "fields"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "devour the mutton", "tokens": ["devour", "the", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "set up an bed", "tokens": ["set", "up", "an", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "build a wood pickaxe", "tokens": ["build", "a", "wood", "pickaxe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "create the axe", "tokens": ["create", "the", "axe"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "excavate a coal", "tokens": ["excavate", "a", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "toss the bread", "tokens": ["toss", "the", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "harvest the wheat", "tokens": ["harvest", "the", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "show status", "tokens": ["show", "status"], "labels": ["O", "O"], "intent": "inspect"}
+{"text": "rest", "tokens": ["rest"], "labels": ["O"], "intent": "sleep"}
+{"text": "harvest a wheat plant", "tokens": ["harvest", "a", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "dig stone deposit", "tokens": ["dig", "stone", "deposit"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "leave 3 stone", "tokens": ["leave", "3", "stone"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "travel to an fields", "tokens": ["travel", "to", "an", "fields"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "place an bed", "tokens": ["place", "an", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "go to a woods", "tokens": ["go", "to", "a", "woods"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "devour a mutton", "tokens": ["devour", "a", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "walk to forest", "tokens": ["walk", "to", "forest"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "consume an meat", "tokens": ["consume", "an", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "move to the cave", "tokens": ["move", "to", "the", "cave"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "drop an bread", "tokens": ["drop", "an", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "construct pickaxe", "tokens": ["construct", "pickaxe"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "discard 1 sticks", "tokens": ["discard", "1", "sticks"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "harvest wheat plant", "tokens": ["harvest", "wheat", "plant"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "deploy an bed", "tokens": ["deploy", "an", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "eat the bread", "tokens": ["eat", "the", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "set up bed", "tokens": ["set", "up", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "discard 5 wool", "tokens": ["discard", "5", "wool"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "devour an meat", "tokens": ["devour", "an", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "mine an coal", "tokens": ["mine", "an", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "make an axe", "tokens": ["make", "an", "axe"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "discard an bread", "tokens": ["discard", "an", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "chop down an oak", "tokens": ["chop", "down", "an", "oak"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "devour mutton", "tokens": ["devour", "mutton"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "throw away 5 wood logs", "tokens": ["throw", "away", "5", "wood", "logs"], "labels": ["O", "O", "B-QTY", "B-ITEM", "I-ITEM"], "intent": "drop"}
+{"text": "take a coal", "tokens": ["take", "a", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "make plank", "tokens": ["make", "plank"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "look around", "tokens": ["look", "around"], "labels": ["O", "O"], "intent": "inspect"}
+{"text": "go to an fields", "tokens": ["go", "to", "an", "fields"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "run to a mines", "tokens": ["run", "to", "a", "mines"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "shear sheep", "tokens": ["shear", "sheep"], "labels": ["O", "B-ITEM"], "intent": "shear"}
+{"text": "grab an surface coal", "tokens": ["grab", "an", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "discard log", "tokens": ["discard", "log"], "labels": ["O", "B-ITEM"], "intent": "drop"}
+{"text": "excavate a coal vein", "tokens": ["excavate", "a", "coal", "vein"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "build an bread", "tokens": ["build", "an", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "eat mutton", "tokens": ["eat", "mutton"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "pick up an surface coal", "tokens": ["pick", "up", "an", "surface", "coal"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "toss 5 planks", "tokens": ["toss", "5", "planks"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "dig a coal deposit", "tokens": ["dig", "a", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "travel to a base", "tokens": ["travel", "to", "a", "base"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "leave 5 bread", "tokens": ["leave", "5", "bread"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "walk to a home", "tokens": ["walk", "to", "a", "home"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "strike", "tokens": ["strike"], "labels": ["O"], "intent": "fight"}
+{"text": "create the bread", "tokens": ["create", "the", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "craft the stone sword", "tokens": ["craft", "the", "stone", "sword"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "consume mutton", "tokens": ["consume", "mutton"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "excavate the coal deposit", "tokens": ["excavate", "the", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "pick a wheat plant", "tokens": ["pick", "a", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "take a surface coal", "tokens": ["take", "a", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "consume meat", "tokens": ["consume", "meat"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "walk to the fields", "tokens": ["walk", "to", "the", "fields"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "drop 2 planks", "tokens": ["drop", "2", "planks"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "fight", "tokens": ["fight"], "labels": ["O"], "intent": "fight"}
+{"text": "drop stick", "tokens": ["drop", "stick"], "labels": ["O", "B-ITEM"], "intent": "drop"}
+{"text": "dig coal", "tokens": ["dig", "coal"], "labels": ["O", "B-ITEM"], "intent": "mine"}
+{"text": "build an sticks", "tokens": ["build", "an", "sticks"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "devour wheat", "tokens": ["devour", "wheat"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "chop down pine tree", "tokens": ["chop", "down", "pine", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "leave 5 stone", "tokens": ["leave", "5", "stone"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "create a axe", "tokens": ["create", "a", "axe"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "build a stick", "tokens": ["build", "a", "stick"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "consume the wheat", "tokens": ["consume", "the", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "move to an base", "tokens": ["move", "to", "an", "base"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "extract the stones", "tokens": ["extract", "the", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "collect wheat", "tokens": ["collect", "wheat"], "labels": ["O", "B-ITEM"], "intent": "harvest"}
+{"text": "go to a plains", "tokens": ["go", "to", "a", "plains"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "extract a stones", "tokens": ["extract", "a", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "extract the coal vein", "tokens": ["extract", "the", "coal", "vein"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "toss 2 plank", "tokens": ["toss", "2", "plank"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "toss the wool", "tokens": ["toss", "the", "wool"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "chop down the tree", "tokens": ["chop", "down", "the", "tree"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "construct a sticks", "tokens": ["construct", "a", "sticks"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "kill", "tokens": ["kill"], "labels": ["O"], "intent": "fight"}
+{"text": "set down an bed", "tokens": ["set", "down", "an", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "drop 1 wood logs", "tokens": ["drop", "1", "wood", "logs"], "labels": ["O", "B-QTY", "B-ITEM", "I-ITEM"], "intent": "drop"}
+{"text": "extract the stone deposit", "tokens": ["extract", "the", "stone", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "make an stone sword", "tokens": ["make", "an", "stone", "sword"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "devour food", "tokens": ["devour", "food"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "cut down oak tree", "tokens": ["cut", "down", "oak", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "make axe", "tokens": ["make", "axe"], "labels": ["O", "B-ITEM"], "intent": "craft"}
+{"text": "consume bread", "tokens": ["consume", "bread"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "devour a food", "tokens": ["devour", "a", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "run to an forest", "tokens": ["run", "to", "an", "forest"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "construct wood sword", "tokens": ["construct", "wood", "sword"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "hit", "tokens": ["hit"], "labels": ["O"], "intent": "fight"}
+{"text": "build a stone pickaxe", "tokens": ["build", "a", "stone", "pickaxe"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "cut down an oak tree", "tokens": ["cut", "down", "an", "oak", "tree"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "devour the bread", "tokens": ["devour", "the", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "travel to a home", "tokens": ["travel", "to", "a", "home"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "dig the coal vein", "tokens": ["dig", "the", "coal", "vein"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "toss 5 wood", "tokens": ["toss", "5", "wood"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "throw away 1 wool", "tokens": ["throw", "away", "1", "wool"], "labels": ["O", "O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "discard planks", "tokens": ["discard", "planks"], "labels": ["O", "B-ITEM"], "intent": "drop"}
+{"text": "cut down a oak", "tokens": ["cut", "down", "a", "oak"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "forge an torch", "tokens": ["forge", "an", "torch"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "cut the pine tree", "tokens": ["cut", "the", "pine", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "battle it", "tokens": ["battle", "it"], "labels": ["O", "O"], "intent": "fight"}
+{"text": "devour a meat", "tokens": ["devour", "a", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "eat the wheat", "tokens": ["eat", "the", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "discard 1 planks", "tokens": ["discard", "1", "planks"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "drop 1 stone", "tokens": ["drop", "1", "stone"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "fell an oak tree", "tokens": ["fell", "an", "oak", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "hit it", "tokens": ["hit", "it"], "labels": ["O", "O"], "intent": "fight"}
+{"text": "take an coal", "tokens": ["take", "an", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "excavate the coal", "tokens": ["excavate", "the", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "attack the enemy", "tokens": ["attack", "the", "enemy"], "labels": ["O", "O", "O"], "intent": "fight"}
+{"text": "walk to mines", "tokens": ["walk", "to", "mines"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "dig a coal", "tokens": ["dig", "a", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "extract an coal vein", "tokens": ["extract", "an", "coal", "vein"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "cut a pine", "tokens": ["cut", "a", "pine"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "devour meat", "tokens": ["devour", "meat"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "take the coal", "tokens": ["take", "the", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "harvest an wheat plant", "tokens": ["harvest", "an", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "eat the mutton", "tokens": ["eat", "the", "mutton"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "show inventory", "tokens": ["show", "inventory"], "labels": ["O", "O"], "intent": "inspect"}
+{"text": "drop 3 bread", "tokens": ["drop", "3", "bread"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "harvest an wheat", "tokens": ["harvest", "an", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "harvest"}
+{"text": "mine a coal", "tokens": ["mine", "a", "coal"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "drop 5 wool", "tokens": ["drop", "5", "wool"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "discard 1 wool", "tokens": ["discard", "1", "wool"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "chop the pine tree", "tokens": ["chop", "the", "pine", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "pick up the coal", "tokens": ["pick", "up", "the", "coal"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "collect"}
+{"text": "construct the bread", "tokens": ["construct", "the", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "fell a tree", "tokens": ["fell", "a", "tree"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "cut down a oak tree", "tokens": ["cut", "down", "a", "oak", "tree"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "collect a wheat plant", "tokens": ["collect", "a", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "drop the stones", "tokens": ["drop", "the", "stones"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "walk to a forest", "tokens": ["walk", "to", "a", "forest"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "run to the cave", "tokens": ["run", "to", "the", "cave"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "devour the food", "tokens": ["devour", "the", "food"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "eat an meat", "tokens": ["eat", "an", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "leave an stone", "tokens": ["leave", "an", "stone"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "chop down tree", "tokens": ["chop", "down", "tree"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "extract a stone", "tokens": ["extract", "a", "stone"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "consume a meat", "tokens": ["consume", "a", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "set up the bed", "tokens": ["set", "up", "the", "bed"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "place"}
+{"text": "throw away a bread", "tokens": ["throw", "away", "a", "bread"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "excavate an coal vein", "tokens": ["excavate", "an", "coal", "vein"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "go to fields", "tokens": ["go", "to", "fields"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "run to a forest", "tokens": ["run", "to", "a", "forest"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "dig an stone deposit", "tokens": ["dig", "an", "stone", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "leave wool", "tokens": ["leave", "wool"], "labels": ["O", "B-ITEM"], "intent": "drop"}
+{"text": "cut tree", "tokens": ["cut", "tree"], "labels": ["O", "B-ITEM"], "intent": "chop"}
+{"text": "excavate a stone deposit", "tokens": ["excavate", "a", "stone", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "craft wood axe", "tokens": ["craft", "wood", "axe"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "build an stone sword", "tokens": ["build", "an", "stone", "sword"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "craft the planks", "tokens": ["craft", "the", "planks"], "labels": ["O", "O", "B-ITEM"], "intent": "craft"}
+{"text": "create stone pickaxe", "tokens": ["create", "stone", "pickaxe"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "harvest the wheat plant", "tokens": ["harvest", "the", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "extract a coal deposit", "tokens": ["extract", "a", "coal", "deposit"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "mine"}
+{"text": "gather the wheat plant", "tokens": ["gather", "the", "wheat", "plant"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
+{"text": "run to an home", "tokens": ["run", "to", "an", "home"], "labels": ["O", "O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "excavate the stone", "tokens": ["excavate", "the", "stone"], "labels": ["O", "O", "B-ITEM"], "intent": "mine"}
+{"text": "chop down oak tree", "tokens": ["chop", "down", "oak", "tree"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "inspect", "tokens": ["inspect"], "labels": ["O"], "intent": "inspect"}
+{"text": "create the wooden sword", "tokens": ["create", "the", "wooden", "sword"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "craft"}
+{"text": "devour an wheat", "tokens": ["devour", "an", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "place a bed", "tokens": ["place", "a", "bed"], "labels": ["O", "O", "B-ITEM"], "intent": "place"}
+{"text": "chop down an tree", "tokens": ["chop", "down", "an", "tree"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "toss 3 bread", "tokens": ["toss", "3", "bread"], "labels": ["O", "B-QTY", "B-ITEM"], "intent": "drop"}
+{"text": "toss an bread", "tokens": ["toss", "an", "bread"], "labels": ["O", "O", "B-ITEM"], "intent": "drop"}
+{"text": "collect the surface coal", "tokens": ["collect", "the", "surface", "coal"], "labels": ["O", "O", "B-ITEM", "I-ITEM"], "intent": "collect"}
+{"text": "chop an pine", "tokens": ["chop", "an", "pine"], "labels": ["O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "eat food", "tokens": ["eat", "food"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "collect coal", "tokens": ["collect", "coal"], "labels": ["O", "B-ITEM"], "intent": "collect"}
+{"text": "consume a wheat", "tokens": ["consume", "a", "wheat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "consume food", "tokens": ["consume", "food"], "labels": ["O", "B-ITEM"], "intent": "eat"}
+{"text": "chop down an oak tree", "tokens": ["chop", "down", "an", "oak", "tree"], "labels": ["O", "O", "O", "B-ITEM", "I-ITEM"], "intent": "chop"}
+{"text": "consume the meat", "tokens": ["consume", "the", "meat"], "labels": ["O", "O", "B-ITEM"], "intent": "eat"}
+{"text": "move to camp", "tokens": ["move", "to", "camp"], "labels": ["O", "O", "B-ZONE"], "intent": "go_to"}
+{"text": "chop down a oak", "tokens": ["chop", "down", "a", "oak"], "labels": ["O", "O", "O", "B-ITEM"], "intent": "chop"}
+{"text": "gather wheat plant", "tokens": ["gather", "wheat", "plant"], "labels": ["O", "B-ITEM", "I-ITEM"], "intent": "harvest"}
